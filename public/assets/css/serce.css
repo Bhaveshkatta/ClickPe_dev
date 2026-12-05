@@ -1,0 +1,18 @@
+ .MakingPaylinkSection {
+	padding: 80px 0;
+	background-color: rgba(88,185,227,.1);
+}.MakingPaylinkSection .MakingMasterPayRow .circle-Box {
+	width: 50%;
+	text-align: center;
+}.MakingPaylinkSection .MakingMasterPayRow .circle-wrapper .circle-tes-sub-wrap1 {
+	width: 75%;
+	height: 75%;
+	top: 12.5%;
+	left: 12.5%;
+	z-index: 1;
+	border: 1px solid rgba(18,34,92,.2);
+}.MakingPaylinkSection .MakingMasterPayRow .cir-testimonial.tes1 {
+	top: 13px;
+	width: 60px;
+	height: 60px;
+}
